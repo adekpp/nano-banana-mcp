@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nano-banana": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${USERPROFILE}/Desktop/nano-banana-mcp/dist/index.js"],
+      "timeout": 600000,
+      "env": { "GEMINI_API_KEY": "${GEMINI_API_KEY:-}" }
+    }
+  }
+}

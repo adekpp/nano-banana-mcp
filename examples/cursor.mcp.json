@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "nano-banana": {
+      "command": "node",
+      "args": ["${userHome}/Desktop/nano-banana-mcp/dist/index.js"],
+      "env": {
+        "GEMINI_API_KEY": "${env:GEMINI_API_KEY}",
+        "NANO_BANANA_ROOTS": "${workspaceFolder}"
+      }
+    }
+  }
+}
