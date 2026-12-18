@@ -118,3 +118,14 @@ npm.cmd run smoke
 ```
 
 Testy uruchamiają proces MCP w obu wersjach protokołu, sprawdzają publiczne schematy, przykłady z poradnika, obsługę plików i symulowane odpowiedzi Google. Testy korzystają z lokalnych plików tymczasowych i nie wymagają klucza. Dla standardowych operacji warstwa Google używa REST Interactions v1beta z nagłówkiem `Api-Revision: 2026-05-20`. Zadania wsadowe korzystają z `batchGenerateContent`. Zmiany w źródłach wymagają ponownego zbudowania i restartu procesu MCP.
+
+## Licencja
+
+Projekt jest udostępniany w modelu **Source-Available** na licencji **[PolyForm Noncommercial License 1.0.0](LICENSE)** (zobacz też [NOTICE](NOTICE)).
+
+- **Dozwolone bez opłat:** użytek osobisty, nauka, testy, projekty hobbystyczne oraz zastosowania niekomercyjne określone w licencji.
+- **Zabronione bez odrębnej licencji komercyjnej:** każde użycie komercyjne, w szczególności wykorzystywanie serwera w produktach komercyjnych i usługach SaaS, jego odsprzedaż oraz odpłatne udostępnianie (np. na marketplace'ach).
+- **Użycie komercyjne:** w celu uzyskania dostępu komercyjnego skorzystaj z oficjalnej płatnej oferty autora lub napisz na adres [hello@adrianpietryga.com](mailto:hello@adrianpietryga.com) w sprawie indywidualnej licencji komercyjnej.
+- **Wkład zewnętrzny (Pull Requests):** ze względu na zachowanie wyłączności praw do licencjonowania komercyjnego repozytorium nie przyjmuje zewnętrznych Pull Requestów bez uprzedniego zawarcia umowy licencyjnej (CLA).
+
+> **Zastrzeżenie dotyczące znaków towarowych.** Jest to nieoficjalny serwer MCP, który nie jest powiązany z firmą Google ani przez nią wspierany. Nazwy *Google*, *Gemini* oraz *Nano Banana* należą do swoich właścicieli.
